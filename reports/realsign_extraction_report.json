@@ -1,0 +1,366 @@
+{
+  "config": "configs\\isl_dataset.json",
+  "manifest": "data\\realsign_manifest.csv",
+  "out_csv": "data\\realsign_landmarks.csv",
+  "hand_model_path": "models\\hand_landmarker.task",
+  "min_detection_confidence": 0.55,
+  "feature_dim": 217,
+  "max_hands": 2,
+  "mirror_left_to_right": false,
+  "total_usable_input": 25085,
+  "extracted_with_hands": 22057,
+  "missed_zero_hands": 3028,
+  "read_failures_count": 0,
+  "read_failures_sample": [],
+  "overall_detection_rate": 0.8792904125971697,
+  "elapsed_seconds": 1352.85,
+  "by_split": {
+    "test": {
+      "hands_0": 558,
+      "hands_1": 2230,
+      "hands_2": 1773,
+      "total": 4561
+    },
+    "train": {
+      "hands_0": 2137,
+      "hands_1": 8489,
+      "hands_2": 7428,
+      "total": 18054
+    },
+    "val": {
+      "hands_0": 333,
+      "hands_1": 1186,
+      "hands_2": 951,
+      "total": 2470
+    }
+  },
+  "by_class": {
+    "A": {
+      "hands_0": 34,
+      "hands_1": 215,
+      "hands_2": 751,
+      "total": 1000
+    },
+    "B": {
+      "hands_0": 247,
+      "hands_1": 46,
+      "hands_2": 706,
+      "total": 999
+    },
+    "C": {
+      "hands_0": 201,
+      "hands_1": 792,
+      "hands_2": 7,
+      "total": 1000
+    },
+    "D": {
+      "hands_0": 232,
+      "hands_1": 19,
+      "hands_2": 733,
+      "total": 984
+    },
+    "E": {
+      "hands_0": 110,
+      "hands_1": 418,
+      "hands_2": 421,
+      "total": 949
+    },
+    "F": {
+      "hands_0": 49,
+      "hands_1": 371,
+      "hands_2": 530,
+      "total": 950
+    },
+    "G": {
+      "hands_0": 139,
+      "hands_1": 418,
+      "hands_2": 426,
+      "total": 983
+    },
+    "H": {
+      "hands_1": 229,
+      "hands_2": 694,
+      "total": 923
+    },
+    "I": {
+      "hands_0": 129,
+      "hands_1": 867,
+      "total": 996
+    },
+    "J": {
+      "hands_0": 25,
+      "hands_1": 119,
+      "hands_2": 804,
+      "total": 948
+    },
+    "K": {
+      "hands_0": 20,
+      "hands_1": 301,
+      "hands_2": 531,
+      "total": 852
+    },
+    "L": {
+      "hands_0": 76,
+      "hands_1": 923,
+      "hands_2": 1,
+      "total": 1000
+    },
+    "M": {
+      "hands_0": 27,
+      "hands_1": 224,
+      "hands_2": 749,
+      "total": 1000
+    },
+    "N": {
+      "hands_0": 151,
+      "hands_1": 606,
+      "hands_2": 232,
+      "total": 989
+    },
+    "O": {
+      "hands_0": 289,
+      "hands_1": 710,
+      "total": 999
+    },
+    "P": {
+      "hands_0": 156,
+      "hands_1": 336,
+      "hands_2": 508,
+      "total": 1000
+    },
+    "Q": {
+      "hands_0": 54,
+      "hands_1": 370,
+      "hands_2": 518,
+      "total": 942
+    },
+    "R": {
+      "hands_0": 4,
+      "hands_1": 584,
+      "hands_2": 326,
+      "total": 914
+    },
+    "S": {
+      "hands_0": 81,
+      "hands_1": 421,
+      "hands_2": 497,
+      "total": 999
+    },
+    "T": {
+      "hands_0": 7,
+      "hands_1": 847,
+      "hands_2": 68,
+      "total": 922
+    },
+    "U": {
+      "hands_0": 206,
+      "hands_1": 794,
+      "total": 1000
+    },
+    "V": {
+      "hands_0": 249,
+      "hands_1": 751,
+      "total": 1000
+    },
+    "W": {
+      "hands_0": 201,
+      "hands_1": 578,
+      "hands_2": 214,
+      "total": 993
+    },
+    "X": {
+      "hands_0": 16,
+      "hands_1": 208,
+      "hands_2": 773,
+      "total": 997
+    },
+    "Y": {
+      "hands_0": 43,
+      "hands_1": 498,
+      "hands_2": 264,
+      "total": 805
+    },
+    "Z": {
+      "hands_0": 282,
+      "hands_1": 260,
+      "hands_2": 399,
+      "total": 941
+    }
+  },
+  "missed_samples_by_class": {
+    "A": [
+      "Training/A/252.jpg",
+      "Training/A/268.jpg",
+      "Training/A/270.jpg",
+      "Training/A/283.jpg",
+      "Training/A/285.jpg"
+    ],
+    "B": [
+      "Training/B/251.jpg",
+      "Training/B/252.jpg",
+      "Training/B/253.jpg",
+      "Training/B/254.jpg",
+      "Training/B/255.jpg"
+    ],
+    "C": [
+      "Training/C/252.jpg",
+      "Training/C/253.jpg",
+      "Training/C/254.jpg",
+      "Training/C/255.jpg",
+      "Training/C/256.jpg"
+    ],
+    "D": [
+      "Training/D/251.jpg",
+      "Training/D/252.jpg",
+      "Training/D/253.jpg",
+      "Training/D/254.jpg",
+      "Training/D/255.jpg"
+    ],
+    "E": [
+      "Training/E/764.jpg",
+      "Training/E/772.jpg",
+      "Training/E/773.jpg",
+      "Training/E/783.jpg",
+      "Training/E/790.jpg"
+    ],
+    "F": [
+      "Training/F/306.jpg",
+      "Training/F/316.jpg",
+      "Training/F/324.jpg",
+      "Training/F/327.jpg",
+      "Training/F/333.jpg"
+    ],
+    "G": [
+      "Training/G/251.jpg",
+      "Training/G/252.jpg",
+      "Training/G/253.jpg",
+      "Training/G/259.jpg",
+      "Training/G/260.jpg"
+    ],
+    "I": [
+      "Training/I/251.jpg",
+      "Training/I/253.jpg",
+      "Training/I/255.jpg",
+      "Training/I/256.jpg",
+      "Training/I/257.jpg"
+    ],
+    "J": [
+      "Training/J/ary109.jpg",
+      "Training/J/ary112.jpg",
+      "Training/J/ary115.jpg",
+      "Training/J/ary117.jpg",
+      "Training/J/ary119.jpg"
+    ],
+    "K": [
+      "Training/K/628.jpg",
+      "Training/K/629.jpg",
+      "Training/K/630.jpg",
+      "Training/K/631.jpg",
+      "Training/K/632.jpg"
+    ],
+    "L": [
+      "Training/L/251.jpg",
+      "Training/L/252.jpg",
+      "Training/L/253.jpg",
+      "Training/L/255.jpg",
+      "Training/L/264.jpg"
+    ],
+    "M": [
+      "Training/M/301.jpg",
+      "Training/M/320.jpg",
+      "Training/M/321.jpg",
+      "Training/M/330.jpg",
+      "Training/M/331.jpg"
+    ],
+    "N": [
+      "Training/N/251.jpg",
+      "Training/N/255.jpg",
+      "Training/N/256.jpg",
+      "Training/N/257.jpg",
+      "Training/N/258.jpg"
+    ],
+    "O": [
+      "Training/O/100.jpg",
+      "Training/O/101.jpg",
+      "Training/O/115.jpg",
+      "Training/O/118.jpg",
+      "Training/O/119.jpg"
+    ],
+    "P": [
+      "Training/P/252.jpg",
+      "Training/P/253.jpg",
+      "Training/P/254.jpg",
+      "Training/P/255.jpg",
+      "Training/P/256.jpg"
+    ],
+    "Q": [
+      "Training/Q/ary101.jpg",
+      "Training/Q/ary113.jpg",
+      "Training/Q/ary114.jpg",
+      "Training/Q/ary115.jpg",
+      "Training/Q/ary119.jpg"
+    ],
+    "R": [
+      "Training/R/861.jpg",
+      "Training/R/866.jpg",
+      "Training/R/871.jpg",
+      "Training/R/881.jpg"
+    ],
+    "S": [
+      "Training/S/ary2.jpg",
+      "Training/S/ary3.jpg",
+      "Training/S/ary4.jpg",
+      "Training/S/ary5.jpg",
+      "Training/S/ary6.jpg"
+    ],
+    "T": [
+      "Training/T/751.jpg",
+      "Training/T/756.jpg",
+      "Training/T/761.jpg",
+      "Training/T/763.jpg",
+      "Training/T/909.jpg"
+    ],
+    "U": [
+      "Training/U/251.jpg",
+      "Training/U/252.jpg",
+      "Training/U/254.jpg",
+      "Training/U/255.jpg",
+      "Training/U/256.jpg"
+    ],
+    "V": [
+      "Training/V/251.jpg",
+      "Training/V/252.jpg",
+      "Training/V/253.jpg",
+      "Training/V/254.jpg",
+      "Training/V/255.jpg"
+    ],
+    "W": [
+      "Training/W/anki17.jpg",
+      "Training/W/anki22.jpg",
+      "Training/W/anki24.jpg",
+      "Training/W/anki25.jpg",
+      "Training/W/anki27.jpg"
+    ],
+    "X": [
+      "Training/X/631.jpg",
+      "Training/X/632.jpg",
+      "Training/X/633.jpg",
+      "Training/X/634.jpg",
+      "Training/X/657.jpg"
+    ],
+    "Y": [
+      "Training/Y/ary102(1).jpg",
+      "Training/Y/ary103(1).jpg",
+      "Training/Y/ary104(1).jpg",
+      "Training/Y/ary105(1).jpg",
+      "Training/Y/ary106(1).jpg"
+    ],
+    "Z": [
+      "Training/Z/anki10.jpg",
+      "Training/Z/anki104.jpg",
+      "Training/Z/anki105.jpg",
+      "Training/Z/anki106.jpg",
+      "Training/Z/anki107.jpg"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Indian Sign Language (ISL) Recognition Pipeline Dependencies
+# Python 3.11, 3.12, and 3.13 are supported (mediapipe>=0.10.30 provides cp313 wheels).
+numpy>=1.26,<3.0
+opencv-python>=4.9,<5.0
+mediapipe>=0.10.30,<0.11
+scikit-learn>=1.4,<2.0
+joblib>=1.3,<2.0
+# Optional for plotting/testing once approved:
+# matplotlib>=3.8
+# pytest>=8.0

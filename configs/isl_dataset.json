@@ -1,0 +1,27 @@
+{
+  "name": "RealSign",
+  "language": "ISL",
+  "task": "alphabet",
+  "source_url": "UNSPECIFIED",
+  "licence": "CC0 1.0",
+  "citation": "",
+  "root_dir": "datasets/RealSign",
+  "media_type": "image",
+  "manifest_path": "data/realsign_manifest.csv",
+  "hand_model_path": "models/hand_landmarker.task",
+  "class_mapping": {},
+  "gesture_types": {},
+  "include_classes": [],
+  "feature_config": {
+    "max_hands": 2,
+    "include_per_hand_coords": true,
+    "include_geometry": true,
+    "include_position": true,
+    "include_orientation": true,
+    "include_inter_hand": true,
+    "include_presence_mask": true,
+    "scale_normalize": true,
+    "mirror_left_to_right": false
+  },
+  "notes": "Extracted at datasets/RealSign/ (Letters: 26, Training: 18,198, Testing: 5,200, Validation: 2,579; total 26,003 files). Manifest at data/realsign_manifest.csv preserves original_split and original_label while assigning leak-free split values using priority Training > Validation > Testing (usable: train=18,054, val=2,470, test=4,561; excluded_corrupt=2, excluded_cross_split_duplicate=711, excluded_within_split_duplicate=179, reference=26). Zero SHA-256 overlap across train/val/test. No verified signer metadata. source_url pending exact URL from user. Original files untouched."
+}
